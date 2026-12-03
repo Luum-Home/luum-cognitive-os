@@ -16,7 +16,7 @@ func copyGovernedSkillRuntime(t *testing.T, projectDir string) {
 	}
 	files := map[string]string{
 		filepath.Join("scripts", "cos_governed_self_improvement.py"): filepath.Join("scripts", "cos_governed_self_improvement.py"),
-		filepath.Join("lib", "governed_self_improvement.py"):         filepath.Join("lib", "governed_self_improvement.py"),
+		filepath.Join("cos_lib", "governed_self_improvement.py"):     filepath.Join("cos_lib", "governed_self_improvement.py"),
 	}
 	for srcRel, dstRel := range files {
 		data, err := os.ReadFile(filepath.Join(sourceRoot, srcRel))

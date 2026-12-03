@@ -14,9 +14,9 @@ func copyProfileBootstrapRuntime(t *testing.T, projectDir string) {
 		t.Fatal(err)
 	}
 	files := map[string]string{
-		filepath.Join("scripts", "cos_profile_bootstrap.py"): filepath.Join("scripts", "cos_profile_bootstrap.py"),
-		filepath.Join("lib", "project_profile_bootstrap.py"): filepath.Join("lib", "project_profile_bootstrap.py"),
-		filepath.Join("lib", "memory_scanner.py"):            filepath.Join("lib", "memory_scanner.py"),
+		filepath.Join("scripts", "cos_profile_bootstrap.py"):     filepath.Join("scripts", "cos_profile_bootstrap.py"),
+		filepath.Join("cos_lib", "project_profile_bootstrap.py"): filepath.Join("cos_lib", "project_profile_bootstrap.py"),
+		filepath.Join("cos_lib", "memory_scanner.py"):            filepath.Join("cos_lib", "memory_scanner.py"),
 	}
 	for srcRel, dstRel := range files {
 		data, err := os.ReadFile(filepath.Join(sourceRoot, srcRel))
